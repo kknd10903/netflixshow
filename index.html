@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Netflix 반응형</title>
+ <link href="favicon.ico" rel="shortcut icon">
+ <link href="css/reset.css" rel="stylesheet">
+ <link href="css/style.css" rel="stylesheet">
+ <link href="css/jquery.fancybox.css" rel="stylesheet">
+ <script src="js/jquery-3.7.0.min.js"></script>
+ <!--외부 스크립드는 j쿼리 아래, 스크립트 위에 위치시킨다-->
+ <script src="js/isotope.pkgd.min.js"></script>
+ <script src="js/jquery.fancybox.js"></script>
+ <!--외부 스크립드는 j쿼리 아래, 스크립트 위에 위치시킨다-->
+ <script src="js/script.js" defer></script>
+ <script src="https://kit.fontawesome.com/85de9a8da0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+ <div class="container">
+  <header class="header">
+   <div class="title">
+    <img src="img/Netflix_Logo_RGB.png" alt="logo">
+    <div class="line"></div>
+    <p>UI/UX DEVELOPMENT</p>
+   </div>
+   <ul class="sns">
+    <li>
+     <a href="#">Twitter</a>
+    </li>
+    <li>
+     <a href="#">Facebook</a>
+    </li>
+    <li>
+     <a href="#">E-mail</a>
+    </li>
+   </ul>
+
+  </header> <!--header end-->
+  <div class="main">
+   <div class="h_menu"><i class="fa-solid fa-bars"></i></div>
+   <ul class="s_menu">
+    <li>
+     <a href="#">로그인</a>
+    </li>
+    <li>
+     <a href="#">Home</a>
+    </li>
+    <li>
+     <a href="#">SNS</a>
+    </li>
+    <li>
+     <a href="#">고객센터</a>
+    </li>
+    <li>
+     <a href="#">회원가입</a>
+    </li>
+   </ul>
+   <ul class="btns">
+    <li class="even" data-filter=".even">Drama</li>
+    <li class="odd" data-filter=".odd">Movie</li>
+    <li class="all active" data-filter="*">ALL</li>
+   </ul>
+   <div class="contents">
+    <div class="box box1 even">
+     <div class="inner">
+      <!--rel 로 그룹을 지어줌-->
+      <a href="img/drama/1ladydua_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/1ladydua.jpg" alt="">
+       <p>레이디 두아</p>
+       <p>가짜일지라도 명품이 되고 싶었던 여자 사라킴.<br> 어디서나 그녀의 이름을 들을 수 있지만 어디서도 진짜 그녀를 만날 수는 없다.</p>
+      </a>
+     </div>
+    </div> <!--box1 end-->
+    <div class="box box2 even">
+     <div class="inner">
+      <a href="img/drama/2hero_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/2hero.png" alt="">
+       <p>약한영웅</p>
+       <p>2025 &nbsp;&nbsp; 청불&nbsp;&nbsp; 시리즈&nbsp;&nbsp; 액션&nbsp;&nbsp; 드라마 장르</p>
+      </a>
+     </div>
+    </div> <!--box2 end-->
+    <div class="box box3 even">
+     <div class="inner">
+      <a href="img/drama/3under_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/3under.png" alt="">
+       <p>언더커버 미쓰홍</p>
+       <p>여의도의 엘리트 증권감독관 홍금보. 비자금 수사를 위해 증권사에 위장 취업하게 되는데,</p>
+      </a>
+     </div>
+    </div> <!--box3 end-->
+    <div class="box box4 even">
+     <div class="inner">
+      <a href="img/drama/4sin_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/4sin_sum.png" alt="">
+       <p>신이랑 법률사무소</p>
+       <p>어느 날 갑자기 귀신을 보게 된 조용한 성격의 변호사. 사연 많은 귀신 의뢰인들의 억울함을 현세에서 풀어주기 위해 야심만만한 경쟁자와 함께 사건을 해결해 나간다.</p>
+      </a>
+     </div>
+    </div> <!--box4 end-->
+    <div class="box box5 even">
+     <div class="inner">
+      <a href="img/drama/5minthlylink.png" class="fancybox" rel="g1">
+       <img src="img/drama/5minthly.png" alt="">
+       <p>월간남친</p>
+       <p>현실 생활에 지쳐 연애할 여유도 없는 웹툰 PD 서미래. 연애 구독 서비스를 통해 새로운 만남과 설렘 가득한 데이트를 경험한다.</p>
+      </a>
+     </div>
+    </div> <!--box5 end-->
+    <div class="box box6 odd">
+     <div class="inner">
+      <a href="img/drama/6war_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/6war.png" alt="">
+       <p>워머신</p>
+       <p>미 육군 레인저 훈련에서 마지막 혹독한 임무를 받은 전투 공병. 자신이 속한 부대를 이끌고 거대한 외계 살상 병기에 맞서 싸워야 한다.</p>
+      </a>
+     </div>
+    </div> <!--box6 end-->
+    <div class="box box7 odd">
+     <div class="inner">
+      <a href="img/drama/7un_link.jpeg" class="fancybox" rel="g1">
+       <img src="img/drama/7un.png" alt="">
+       <p>언포기버블</p>
+       <p>살인죄로 복역 후 출소한 루스. 과거를 용서해주지 않는 냉담한 사회에서 고통받던 그녀는 오래전 헤어져야 했던 동생을 찾으러 나선다.</p>
+      </a>
+     </div>
+    </div> <!--box7 end-->
+    <div class="box box8 odd">
+     <div class="inner">
+      <a href="img/drama/8frank_link.jpg" class="fancybox" rel="g1">
+       <img src="img/drama/8frank.png" alt="">
+       <p>프랑켄슈타인</p>
+       <p>아카데미 수상 감독 기예르모 델토로가 메리 셸리의 고전 소설을 새롭게 그려낸다. 천재 과학자와 그의 파괴적인 야망이 불러온 어느 피조물의 이야기.</p>
+      </a>
+     </div>
+    </div> <!--box8 end-->
+    <div class="box box9 odd">
+     <div class="inner">
+      <a href="img/drama/9one_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/9one.png" alt="">
+       <p>원피스</p>
+       <p>With his straw hat and ragtag crew, young pirate Monkey D. Luffy goes on an epic voyage for treasure in this live-action adaptation of the popular manga. </p>
+      </a>
+     </div>
+    </div> <!--box9 end-->
+    <div class="box box10 even">
+     <div class="inner">
+      <a href="img/drama/10translate_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/10translate.png" alt="">
+       <p>이 사랑 통역 되나요?</p>
+       <p>촬영차 전 세계를 오가는 스타 배우와 그녀의 통역사. 서로를 향한 마음이 깊어지는 것과 달리 설렘의 감정은 자꾸만 오역이 되는데. 과연 둘만의 사랑의 언어를 찾을 수 있을까?</p>
+      </a>
+     </div>
+    </div> <!--box10 end-->
+    <div class="box box11 even">
+     <div class="inner">
+      <a href="img/drama/11fuk_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/11fuk.png" alt="">
+       <p>폭싹 속았수다</p>
+       <p>당차고 요망진 소녀와 무쇠처럼 우직하고 단단한 소년. 제주 바닷가 작은 마을에서 한 뼘씩 자라온 둘의 인생은 어디로 향할까. </p>
+      </a>
+     </div>
+    </div> <!--box11 end-->
+    <div class="box box12 odd">
+     <div class="inner">
+      <a href="img/drama/12trol_link.jpg" class="fancybox" rel="g1">
+       <img src="img/drama/12trol.png" alt="">
+       <p>트롤의 습격</p>
+       <p>노르웨이 산중에서 일어난 폭발로 고대의 트롤이 깨어난다. 정부 관료들은 끔찍한 재앙을 초래하는 트롤을 막기 위해 용감한 고생물학자에게 임무를 맡기는데.</p>
+      </a>
+     </div>
+    </div> <!--box12 end-->
+    <div class="box box13 odd">
+     <div class="inner">
+      <a href="img/drama/13jeon_link.jpg" class="fancybox" rel="g1">
+       <img src="img/drama/13jeon.png" alt="">
+       <p>전란</p>
+       <p>조선 최고 무신 집안의 아들 종려와 그의 몸종 천영. 함께 자란 두 남자가 왜란의 시대에 적이 되어 다시 만난다.</p>
+      </a>
+     </div>
+    </div> <!--box13 end-->
+    <div class="box box14 even">
+     <div class="inner">
+      <a href="img/drama/14ja100_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/14ja100.png" alt="">
+       <p>자백의 대가</p>
+       <p>남편을 죽였다는 혐의로 궁지에 몰린 여자. 그녀에게 의문의 여인이 다가와 거래를 제안한다. </p>
+      </a>
+     </div>
+    </div> <!--box14 end-->
+    <div class="box box15 odd">
+     <div class="inner">
+      <a href="img/drama/15flood_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/15hong.png" alt="">
+       <p>대홍수</p>
+       <p>대홍수가 덮친 지구 종말의 날. 물에 잠겨가는 아파트에 갇힌 연구원과 어린 아들이 탈출을 시도한다. 그 순간 도착한 중대 임무. 그녀는 인류의 운명이 걸린 과제를 끝까지 완수할 수 있을까. </p>
+      </a>
+     </div>
+    </div> <!--box15 end-->
+    <div class="box box16 even">
+     <div class="inner">
+      <a href="img/drama/16sq_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/16sq.png" alt="">
+       <p>오징어 게임</p>
+       <p>빚에 쫓기는 수백 명의 사람들이 서바이벌 게임에 뛰어든다. 거액의 상금으로 새로운 삶을 시작하기 위해. 하지만 모두 승자가 될 순 없는 법. 탈락하는 이들은 치명적인 결과를 각오해야 한다.</p>
+      </a>
+     </div>
+    </div> <!--box16 end-->
+    <div class="box box17 odd">
+     <div class="inner">
+      <a href="img/drama/17seoul_link.jpg" class="fancybox" rel="g1">
+       <img src="img/drama/17kpop.png" alt="">
+       <p>K-pop 데몬헌터스</p>
+       <p>케이팝 슈퍼스타 루미, 미라, 조이. 매진을 기록하는 대형 스타디움 공연이 없을 때면 이들은 또 다른 활동에 나선다. 바로 비밀 능력을 이용해 팬들을 초자연적 위협으로부터 보호하는 것.</p>
+      </a>
+     </div>
+    </div> <!--box17 end-->
+    <div class="box box18 even">
+     <div class="inner">
+      <a href="img/drama/18glory_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/18glory.png" alt="">
+       <p>더 글로리</p>
+       <p>고등학교 시절, 끔찍한 괴롭힘에 시달렸던 여자. 많은 시간이 흐른 후, 가해자들을 응징하기 위해 그녀가 치밀한 복수를 감행한다.</p>
+      </a>
+     </div>
+    </div> <!--box18 end-->
+    <div class="box box19 odd">
+     <div class="inner">
+      <a href="img/drama/19lost_link.png" class="fancybox" rel="g1">
+       <img src="img/drama/19lost.png" alt="">
+       <p>로스트 인 스페이스</p>
+       <p>지구보다 나은 삶을 향해 우주로 떠난 로빈슨 가족. 이주지로 향하던 도중 불시착하고 만다. 모든 것이 수상한 미지의 행성. 매 순간 새로운 위험에서 살아남아라!</p>
+      </a>
+     </div>
+    </div> <!--box19 end-->
+    <div class="box box20 odd">
+     <div class="inner">
+      <a href="img/drama/20seoul_link.jpg" class="fancybox" rel="g1">
+       <img src="img/drama/20seoul.png" alt="">
+       <p>서울대작전</p>
+       <p>1988년 서울올림픽을 앞두고, 드라이버와 정비 전문가 등이 모인 팀이 특수 위장 작전에 투입된다.</p>
+      </a>
+     </div>
+    </div> <!--box20 end-->
+   </div>
+  </div> <!--main end-->
+ </div>
+ 
+</body>
+</html>
